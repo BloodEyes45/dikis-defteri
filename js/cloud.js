@@ -156,6 +156,9 @@ export function authErrorMessage(error) {
       return 'İnternete bağlanılamadı.'
     case 'auth/too-many-requests':
       return 'Çok fazla deneme yapıldı, biraz sonra tekrar dene.'
+    case 'auth/configuration-not-found':
+    case 'auth/operation-not-allowed':
+      return 'Firebase projesinde E-posta/Şifre girişi açık değil. Console → Authentication → Sign-in method → Email/Password → Enable.'
     default:
       return 'İşlem tamamlanamadı. Bilgileri kontrol edip tekrar dene.'
   }
